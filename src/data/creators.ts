@@ -635,7 +635,7 @@ const baseCreators: Omit<Creator, "slug">[] = [
   },
   // New profile slots: replace each entry's details individually, preserving its id.
   // Names, photos, categories and contact information stay pending until supplied.
-  { id: 24, name: "New Creator 1", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 24, name: "Rasia Nagi", image: "/placeholder.svg", story: "Profile details coming soon." },
   { id: 25, name: "New Creator 2", image: "/placeholder.svg", story: "Profile details coming soon." },
   { id: 26, name: "New Creator 3", image: "/placeholder.svg", story: "Profile details coming soon." },
   { id: 27, name: "New Creator 4", image: "/placeholder.svg", story: "Profile details coming soon." },
