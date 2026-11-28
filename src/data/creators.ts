@@ -636,36 +636,36 @@ const baseCreators: Omit<Creator, "slug">[] = [
   // New profile slots: replace each entry's details individually, preserving its id.
   // Names, photos, categories and contact information stay pending until supplied.
   { id: 24, name: "Rasia Nagi", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 25, name: "New Creator 2", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 26, name: "New Creator 3", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 27, name: "New Creator 4", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 28, name: "New Creator 5", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 29, name: "New Creator 6", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 30, name: "New Creator 7", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 31, name: "New Creator 8", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 32, name: "New Creator 9", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 33, name: "New Creator 10", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 34, name: "New Creator 11", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 35, name: "New Creator 12", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 36, name: "New Creator 13", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 37, name: "New Creator 14", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 38, name: "New Creator 15", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 39, name: "New Creator 16", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 40, name: "New Creator 17", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 41, name: "New Creator 18", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 42, name: "New Creator 19", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 43, name: "New Creator 20", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 44, name: "New Creator 21", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 45, name: "New Creator 22", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 46, name: "New Creator 23", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 47, name: "New Creator 24", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 48, name: "New Creator 25", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 49, name: "New Creator 26", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 50, name: "New Creator 27", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 51, name: "New Creator 28", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 52, name: "New Creator 29", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 53, name: "New Creator 30", image: "/placeholder.svg", story: "Profile details coming soon." },
-  { id: 54, name: "New Creator 31", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 25, name: "Rubani Vasisht", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 26, name: "Richa Jain", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 27, name: "Neelam Maheshwari", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 28, name: "Preeti Kedia", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 29, name: "Anjali Valecha", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 30, name: "Shazia Parveen", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 31, name: "Neera Rangra", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 32, name: "Bushra Seher", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 33, name: "Aakash", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 34, name: "Hina Rustam", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 35, name: "Mahesh Kumar", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 36, name: "Sanu Khan", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 37, name: "Annu Jain", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 38, name: "Deepak", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 39, name: "Sachin", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 40, name: "Ashok Bhatt", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 41, name: "Pooja", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 42, name: "Arti", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 43, name: "Ambika Devi", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 44, name: "Sanjay", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 45, name: "Jeet", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 46, name: "Pooja", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 47, name: "Jyoti", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 48, name: "Harish Sachdev", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 49, name: "Deepika Vij", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 50, name: "Rakhi Goyal", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 51, name: "Guneet", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 52, name: "Shruti Khanna", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 53, name: "Niharika", image: "/placeholder.svg", story: "Profile details coming soon." },
+  { id: 54, name: "Kanica Soni", image: "/placeholder.svg", story: "Profile details coming soon." },
   { id: 55, name: "New Creator 32", image: "/placeholder.svg", story: "Profile details coming soon." },
   { id: 56, name: "New Creator 33", image: "/placeholder.svg", story: "Profile details coming soon." },
 ];
@@ -725,8 +725,26 @@ const slugify = (name: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-export const creators: Creator[] = baseCreators.map((a, idx) => ({
-  ...normalizeTimings(normalizeWorkLocation(a)),
-  image: a.image ?? templateImages[idx % templateImages.length],
-  slug: slugify(a.name),
-}));
+// Two people can share a display name, so each profile needs its own address.
+const withUniqueSlugs = (base: BaseCreator[]): Creator[] => {
+  const used = new Set<string>();
+
+  return base.map((a, idx) => {
+    const root = slugify(a.name);
+    let slug = root;
+    let suffix = 2;
+    while (used.has(slug)) {
+      slug = `${root}-${suffix}`;
+      suffix += 1;
+    }
+    used.add(slug);
+
+    return {
+      ...normalizeTimings(normalizeWorkLocation(a)),
+      image: a.image ?? templateImages[idx % templateImages.length],
+      slug,
+    };
+  });
+};
+
+export const creators: Creator[] = withUniqueSlugs(baseCreators);
